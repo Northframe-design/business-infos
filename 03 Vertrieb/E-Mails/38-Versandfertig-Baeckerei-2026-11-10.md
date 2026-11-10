@@ -1,7 +1,7 @@
 # Akquise-Paket · Bäckerei Fort Worth · 10.11.2026
 
 **Bei Zoho terminiert (10.11.2026): Di 17.11.2026, 09:00 Uhr Texas-Zeit (16:00 Uhr deutscher Zeit)**, Zoho-ID 1794318658826002100, PDF und MP4 angehängt. Terminiert ist noch nicht versendet. S01 v3 / manual_assignment, Kohorte exp_bakery_tx_assistant_20261110. Geplanter Versandtag (Zufall, Versandtag-Test): **Tuesday, 17.11.2026**, 8–10 Uhr Texas-Zeit.
-Vor echtem Versand: Zustellprobe mit beiden Anhängen an eigene Postfächer.
+Zustellprobe am 10.11. bestanden: Testmail mit PDF und MP4 kam im eigenen Gmail-Posteingang an (nicht Spam).
 
 ## Honey Bunch Bake Shop
 
