@@ -1,6 +1,8 @@
 # Nächste Zweitmails – Schreinerei und Naturstein
 
-**9 Entwürfe; nichts versendet oder terminiert.**
+**Historischer Entwurfsstand: 9 Entwürfe; damals nichts versendet oder terminiert.**
+
+**Aktualisierung 10.11.2026:** Alle neun sind nach ausdrücklichem Nutzerauftrag in Zoho terminiert: vier für 10.11. und fünf für 12.11. Einzeltermine und IDs: [[37-Follow-up-Versand-2026-11-10]]. Noch keine Zustellung bestätigt.
 
 ## Termine
 

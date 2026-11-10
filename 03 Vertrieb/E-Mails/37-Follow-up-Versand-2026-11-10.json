@@ -1,0 +1,718 @@
+{
+  "authorization": "User: kannst du mir die Fpllow ups versenden? (2026-11-10)",
+  "prepared_at": "2026-11-10T09:25:03.252149+00:00",
+  "account": "hello@northframesites.com",
+  "schedule_rationale": "6 existing initial mails in Outbox for today; maximum 10 acquisition messages/day. Four today, ten Thursday. Wednesday Veterans Day skipped. 08:30-09:15 Texas time. No new experiment or strategy change.",
+  "messages": [
+    {
+      "company": "Precision Woodworks",
+      "local_message_id": "msg_precision_woodworks_followup_202611_001",
+      "recipient_id": "rec_precision_woodworks",
+      "scheduled_for": "2026-11-10T15:30:00+01:00",
+      "texas_time": "2026-11-10T08:30:00-06:00",
+      "status": "scheduled",
+      "request": {
+        "path_variables": {
+          "accountId": "582393000000002002",
+          "messageId": "1793116801600011700"
+        },
+        "body": {
+          "applicationMessageId": "msg_precision_woodworks_followup_202611_001",
+          "fromAddress": "hello@northframesites.com",
+          "toAddress": "gina@precisionwoodworkstx.com",
+          "subject": "Re: Precision Woodworks: cabinetry built to the inch, online",
+          "content": "Hi Precision Woodworks team,\n\nThe appointment link in the concept sits alongside the cabinetry photos, so someone who likes the work has a clear next step without searching the page. The PDF in my previous email shows the concept.\n\nWould that be useful for your appointment inquiries?\n\nBest,\nNathanael Gutperl\nNorthframe | Website design\nhello@northframesites.com\nAdalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany\nBusiness solicitation. Prefer no further emails? Reply \"no thanks\" and I won't follow up.",
+          "contentType": "plaintext",
+          "encoding": "UTF-8",
+          "includeOriginalContent": false,
+          "includeSignature": false,
+          "readReceipt": false,
+          "isSendAndArchive": false,
+          "isSchedule": true,
+          "scheduleType": 6,
+          "scheduleTimeLong": "1794321000000",
+          "scheduleTime": "11/10/2026 15:30:00",
+          "timeZone": "Europe/Berlin"
+        }
+      },
+      "sent_at": null,
+      "provider_receipt": {
+        "local_message_id": "msg_precision_woodworks_followup_202611_001",
+        "provider_message_id": "1794302728623013400",
+        "to": "gina@precisionwoodworkstx.com",
+        "subject": "Re: Precision Woodworks: cabinetry built to the inch, online",
+        "status": "scheduled_provider_confirmed",
+        "schedule_time_ms": 1794321000000,
+        "provider_is_schedule": true,
+        "time_zone": "Europe/Berlin"
+      },
+      "verified_in_outbox_at": "2026-11-10T09:34:53.252Z"
+    },
+    {
+      "company": "Douglas Custom Cabinets",
+      "local_message_id": "msg_douglas_custom_cabinets_followup_202611_001",
+      "recipient_id": "rec_douglas_custom_cabinets",
+      "scheduled_for": "2026-11-10T15:35:00+01:00",
+      "texas_time": "2026-11-10T08:35:00-06:00",
+      "status": "scheduled",
+      "request": {
+        "path_variables": {
+          "accountId": "582393000000002002",
+          "messageId": "1793116802729014500"
+        },
+        "body": {
+          "applicationMessageId": "msg_douglas_custom_cabinets_followup_202611_001",
+          "fromAddress": "hello@northframesites.com",
+          "toAddress": "info@douglascustomcabinetry.com",
+          "subject": "Re: Douglas: putting the Greenville shop up front",
+          "content": "Hi Douglas Cabinetry team,\n\nThe concept walks visitors from the on-site consultation to installation. That gives someone planning cabinets a way to understand what happens next, as well as seeing the Greenville shop. The PDF in my previous email shows the concept.\n\nDoes that match how you would like customers to approach a project?\n\nBest,\nNathanael Gutperl\nNorthframe | Website design\nhello@northframesites.com\nAdalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany\nBusiness solicitation. Prefer no further emails? Reply \"no thanks\" and I won't follow up.",
+          "contentType": "plaintext",
+          "encoding": "UTF-8",
+          "includeOriginalContent": false,
+          "includeSignature": false,
+          "readReceipt": false,
+          "isSendAndArchive": false,
+          "isSchedule": true,
+          "scheduleType": 6,
+          "scheduleTimeLong": "1794321300000",
+          "scheduleTime": "11/10/2026 15:35:00",
+          "timeZone": "Europe/Berlin"
+        }
+      },
+      "sent_at": null,
+      "provider_receipt": {
+        "local_message_id": "msg_douglas_custom_cabinets_followup_202611_001",
+        "provider_message_id": "1794302943522002100",
+        "to": "info@douglascustomcabinetry.com",
+        "subject": "Re: Douglas: putting the Greenville shop up front",
+        "status": "scheduled_provider_confirmed",
+        "schedule_time_ms": 1794321300000,
+        "provider_is_schedule": true,
+        "time_zone": "Europe/Berlin"
+      },
+      "verified_in_outbox_at": "2026-11-10T09:34:53.252Z"
+    },
+    {
+      "company": "Amish Cabinets of Texas",
+      "local_message_id": "msg_amish_cabinets_of_texas_followup_202611_001",
+      "recipient_id": "rec_amish_cabinets_of_texas",
+      "scheduled_for": "2026-11-10T15:40:00+01:00",
+      "texas_time": "2026-11-10T08:40:00-06:00",
+      "status": "scheduled",
+      "request": {
+        "path_variables": {
+          "accountId": "582393000000002002",
+          "messageId": "1793116802780014500"
+        },
+        "body": {
+          "applicationMessageId": "msg_amish_cabinets_of_texas_followup_202611_001",
+          "fromAddress": "hello@northframesites.com",
+          "toAddress": "info@amishoftexas.com",
+          "subject": "Re: Amish Cabinets of Texas: let the hardwood lead",
+          "content": "Hi Amish Cabinets of Texas team,\n\nThe hardwood choice is the starting point of the concept. It gives visitors a way to explore the materials before taking the next step toward an estimate. The PDF in my previous email shows the concept.\n\nWould that fit how people begin choosing cabinets in your showroom?\n\nBest,\nNathanael Gutperl\nNorthframe | Website design\nhello@northframesites.com\nAdalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany\nBusiness solicitation. Prefer no further emails? Reply \"no thanks\" and I won't follow up.",
+          "contentType": "plaintext",
+          "encoding": "UTF-8",
+          "includeOriginalContent": false,
+          "includeSignature": false,
+          "readReceipt": false,
+          "isSendAndArchive": false,
+          "isSchedule": true,
+          "scheduleType": 6,
+          "scheduleTimeLong": "1794321600000",
+          "scheduleTime": "11/10/2026 15:40:00",
+          "timeZone": "Europe/Berlin"
+        }
+      },
+      "sent_at": null,
+      "provider_receipt": {
+        "local_message_id": "msg_amish_cabinets_of_texas_followup_202611_001",
+        "provider_message_id": "1794302960934002100",
+        "to": "info@amishoftexas.com",
+        "subject": "Re: Amish Cabinets of Texas: let the hardwood lead",
+        "status": "scheduled_provider_confirmed",
+        "schedule_time_ms": 1794321600000,
+        "provider_is_schedule": true,
+        "time_zone": "Europe/Berlin"
+      },
+      "verified_in_outbox_at": "2026-11-10T09:34:53.252Z"
+    },
+    {
+      "company": "Abilene Millwork",
+      "local_message_id": "msg_abilene_millwork_followup_202611_001",
+      "recipient_id": "rec_abilene_millwork",
+      "scheduled_for": "2026-11-10T15:45:00+01:00",
+      "texas_time": "2026-11-10T08:45:00-06:00",
+      "status": "scheduled",
+      "request": {
+        "path_variables": {
+          "accountId": "582393000000002002",
+          "messageId": "1793116803117014500"
+        },
+        "body": {
+          "applicationMessageId": "msg_abilene_millwork_followup_202611_001",
+          "fromAddress": "hello@northframesites.com",
+          "toAddress": "info@abilenemillwork.com",
+          "subject": "Re: Abilene Millwork: the Sash & Door story, up front",
+          "content": "Hi Abilene Millwork team,\n\nThe concept brings the shop history and the three crafts together, rather than leaving that introduction on a separate About page. The estimate inquiry stays close to the work examples. The PDF in my previous email shows the concept.\n\nDoes that feel like a useful introduction to Abilene Millwork?\n\nBest,\nNathanael Gutperl\nNorthframe | Website design\nhello@northframesites.com\nAdalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany\nBusiness solicitation. Prefer no further emails? Reply \"no thanks\" and I won't follow up.",
+          "contentType": "plaintext",
+          "encoding": "UTF-8",
+          "includeOriginalContent": false,
+          "includeSignature": false,
+          "readReceipt": false,
+          "isSendAndArchive": false,
+          "isSchedule": true,
+          "scheduleType": 6,
+          "scheduleTimeLong": "1794321900000",
+          "scheduleTime": "11/10/2026 15:45:00",
+          "timeZone": "Europe/Berlin"
+        }
+      },
+      "sent_at": null,
+      "provider_receipt": {
+        "local_message_id": "msg_abilene_millwork_followup_202611_001",
+        "provider_message_id": "1794302995141013400",
+        "to": "info@abilenemillwork.com",
+        "subject": "Re: Abilene Millwork: the Sash & Door story, up front",
+        "status": "scheduled_provider_confirmed",
+        "schedule_time_ms": 1794321900000,
+        "provider_is_schedule": true,
+        "time_zone": "Europe/Berlin"
+      },
+      "verified_in_outbox_at": "2026-11-10T09:34:53.252Z"
+    },
+    {
+      "company": "Armadillo Custom Cabinets",
+      "local_message_id": "msg_armadillo_custom_cabinets_followup_202611_001",
+      "recipient_id": "rec_armadillo_custom_cabinets",
+      "scheduled_for": "2026-11-12T15:30:00+01:00",
+      "texas_time": "2026-11-12T08:30:00-06:00",
+      "status": "scheduled",
+      "request": {
+        "path_variables": {
+          "accountId": "582393000000002002",
+          "messageId": "1793116802885014501"
+        },
+        "body": {
+          "applicationMessageId": "msg_armadillo_custom_cabinets_followup_202611_001",
+          "fromAddress": "hello@northframesites.com",
+          "toAddress": "johnm@armadillocustomcabinets.com",
+          "subject": "Re: Armadillo: one phone number, more cabinets up front",
+          "content": "Hi Armadillo team,\n\nBeyond the phone-number detail, the concept gives the cabinet photos the first word. It is intended to help someone see the kind of work you make before calling to discuss their own project. The PDF in my previous email shows the concept.\n\nWould that direction suit Armadillo?\n\nBest,\nNathanael Gutperl\nNorthframe | Website design\nhello@northframesites.com\nAdalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany\nBusiness solicitation. Prefer no further emails? Reply \"no thanks\" and I won't follow up.",
+          "contentType": "plaintext",
+          "encoding": "UTF-8",
+          "includeOriginalContent": false,
+          "includeSignature": false,
+          "readReceipt": false,
+          "isSendAndArchive": false,
+          "isSchedule": true,
+          "scheduleType": 6,
+          "scheduleTimeLong": "1794493800000",
+          "scheduleTime": "11/12/2026 15:30:00",
+          "timeZone": "Europe/Berlin"
+        }
+      },
+      "sent_at": null,
+      "provider_receipt": {
+        "local_message_id": "msg_armadillo_custom_cabinets_followup_202611_001",
+        "provider_message_id": "1794303012498002100",
+        "to": "johnm@armadillocustomcabinets.com",
+        "subject": "Re: Armadillo: one phone number, more cabinets up front",
+        "status": "scheduled_provider_confirmed",
+        "schedule_time_ms": 1794493800000,
+        "provider_is_schedule": true,
+        "time_zone": "Europe/Berlin"
+      },
+      "verified_in_outbox_at": "2026-11-10T09:34:53.252Z"
+    },
+    {
+      "company": "Hazmak",
+      "local_message_id": "msg_hazmak_countertops_followup_202611_001",
+      "recipient_id": "rec_hazmak_countertops",
+      "scheduled_for": "2026-11-12T15:35:00+01:00",
+      "texas_time": "2026-11-12T08:35:00-06:00",
+      "status": "scheduled",
+      "request": {
+        "path_variables": {
+          "accountId": "582393000000002002",
+          "messageId": "1793203202222014500"
+        },
+        "body": {
+          "applicationMessageId": "msg_hazmak_countertops_followup_202611_001",
+          "fromAddress": "hello@northframesites.com",
+          "toAddress": "sales@hazmakcountertops.com",
+          "subject": "Re: Hazmak: your stone, shown in English and Spanish",
+          "content": "Hi Hazmak team,\n\nThe Spanish version follows the same materials and process as the English version. The aim is to make the introduction to your stonework useful in either language. The PDF in my previous email shows the concept.\n\nWould that be helpful for the customers you serve?\n\nBest,\nNathanael Gutperl\nNorthframe | Website design\nhello@northframesites.com\nAdalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany\nBusiness solicitation. Prefer no further emails? Reply \"no thanks\" and I won't follow up.",
+          "contentType": "plaintext",
+          "encoding": "UTF-8",
+          "includeOriginalContent": false,
+          "includeSignature": false,
+          "readReceipt": false,
+          "isSendAndArchive": false,
+          "isSchedule": true,
+          "scheduleType": 6,
+          "scheduleTimeLong": "1794494100000",
+          "scheduleTime": "11/12/2026 15:35:00",
+          "timeZone": "Europe/Berlin"
+        }
+      },
+      "sent_at": null,
+      "provider_receipt": {
+        "local_message_id": "msg_hazmak_countertops_followup_202611_001",
+        "provider_message_id": "1794303029520010900",
+        "to": "sales@hazmakcountertops.com",
+        "subject": "Re: Hazmak: your stone, shown in English and Spanish",
+        "status": "scheduled_provider_confirmed",
+        "schedule_time_ms": 1794494100000,
+        "provider_is_schedule": true,
+        "time_zone": "Europe/Berlin"
+      },
+      "verified_in_outbox_at": "2026-11-10T09:34:53.252Z"
+    },
+    {
+      "company": "Hidalgo Granite",
+      "local_message_id": "msg_hidalgo_granite_followup_202611_001",
+      "recipient_id": "rec_hidalgo_granite",
+      "scheduled_for": "2026-11-12T15:40:00+01:00",
+      "texas_time": "2026-11-12T08:40:00-06:00",
+      "status": "scheduled",
+      "request": {
+        "path_variables": {
+          "accountId": "582393000000002002",
+          "messageId": "1793203200395011700"
+        },
+        "body": {
+          "applicationMessageId": "msg_hidalgo_granite_followup_202611_001",
+          "fromAddress": "hello@northframesites.com",
+          "toAddress": "hidalgogranite@gmail.com",
+          "subject": "Re: Hidalgo Granite: laser-measured, and shown that way",
+          "content": "Hi Hidalgo Granite team,\n\nThe concept introduces the laser measuring and CNC cutting alongside the finished stonework. It gives visitors some context for how their countertop is made, rather than showing only the result. The PDF in my previous email shows the concept.\n\nWould that be a useful part of your website?\n\nBest,\nNathanael Gutperl\nNorthframe | Website design\nhello@northframesites.com\nAdalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany\nBusiness solicitation. Prefer no further emails? Reply \"no thanks\" and I won't follow up.",
+          "contentType": "plaintext",
+          "encoding": "UTF-8",
+          "includeOriginalContent": false,
+          "includeSignature": false,
+          "readReceipt": false,
+          "isSendAndArchive": false,
+          "isSchedule": true,
+          "scheduleType": 6,
+          "scheduleTimeLong": "1794494400000",
+          "scheduleTime": "11/12/2026 15:40:00",
+          "timeZone": "Europe/Berlin"
+        }
+      },
+      "sent_at": null,
+      "provider_receipt": {
+        "local_message_id": "msg_hidalgo_granite_followup_202611_001",
+        "provider_message_id": "1794303064185002100",
+        "to": "hidalgogranite@gmail.com",
+        "subject": "Re: Hidalgo Granite: laser-measured, and shown that way",
+        "status": "scheduled_provider_confirmed",
+        "schedule_time_ms": 1794494400000,
+        "provider_is_schedule": true,
+        "time_zone": "Europe/Berlin"
+      },
+      "verified_in_outbox_at": "2026-11-10T09:34:53.252Z"
+    },
+    {
+      "company": "MTTS Granite and Marble",
+      "local_message_id": "msg_mtts_granite_marble_followup_202611_001",
+      "recipient_id": "rec_mtts_granite_marble",
+      "scheduled_for": "2026-11-12T15:45:00+01:00",
+      "texas_time": "2026-11-12T08:45:00-06:00",
+      "status": "scheduled",
+      "request": {
+        "path_variables": {
+          "accountId": "582393000000002002",
+          "messageId": "1793203201264014500"
+        },
+        "body": {
+          "applicationMessageId": "msg_mtts_granite_marble_followup_202611_001",
+          "fromAddress": "hello@northframesites.com",
+          "toAddress": "mttswaco@gmail.com",
+          "subject": "Re: MTTS: the all-in price, front and center",
+          "content": "Hi MTTS team,\n\nThe all-in price list sits next to the work and showroom details in the concept. It lets someone understand what is included before deciding to visit or get in touch. The PDF in my previous email shows the concept.\n\nDoes that match the questions customers usually bring to you?\n\nBest,\nNathanael Gutperl\nNorthframe | Website design\nhello@northframesites.com\nAdalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany\nBusiness solicitation. Prefer no further emails? Reply \"no thanks\" and I won't follow up.",
+          "contentType": "plaintext",
+          "encoding": "UTF-8",
+          "includeOriginalContent": false,
+          "includeSignature": false,
+          "readReceipt": false,
+          "isSendAndArchive": false,
+          "isSchedule": true,
+          "scheduleType": 6,
+          "scheduleTimeLong": "1794494700000",
+          "scheduleTime": "11/12/2026 15:45:00",
+          "timeZone": "Europe/Berlin"
+        }
+      },
+      "sent_at": null,
+      "provider_receipt": {
+        "local_message_id": "msg_mtts_granite_marble_followup_202611_001",
+        "provider_message_id": "1794303081641013400",
+        "to": "mttswaco@gmail.com",
+        "subject": "Re: MTTS: the all-in price, front and center",
+        "status": "scheduled_provider_confirmed",
+        "schedule_time_ms": 1794494700000,
+        "provider_is_schedule": true,
+        "time_zone": "Europe/Berlin"
+      },
+      "verified_in_outbox_at": "2026-11-10T09:34:53.252Z"
+    },
+    {
+      "company": "Texas T Granite",
+      "local_message_id": "msg_texas_t_granite_followup_202611_001",
+      "recipient_id": "rec_texas_t_granite",
+      "scheduled_for": "2026-11-12T15:50:00+01:00",
+      "texas_time": "2026-11-12T08:50:00-06:00",
+      "status": "scheduled",
+      "request": {
+        "path_variables": {
+          "accountId": "582393000000002002",
+          "messageId": "1793203200899011700"
+        },
+        "body": {
+          "applicationMessageId": "msg_texas_t_granite_followup_202611_001",
+          "fromAddress": "hello@northframesites.com",
+          "toAddress": "texastgranite@gmail.com",
+          "subject": "Re: Texas T Granite: one number for the Big Country",
+          "content": "Hi Texas T Granite team,\n\nThe first screen brings the Big Country towns together with the estimate contact. The idea is to help visitors see whether you cover their area before they call about a countertop. The PDF in my previous email shows the concept.\n\nWould that be useful for your customers?\n\nBest,\nNathanael Gutperl\nNorthframe | Website design\nhello@northframesites.com\nAdalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany\nBusiness solicitation. Prefer no further emails? Reply \"no thanks\" and I won't follow up.",
+          "contentType": "plaintext",
+          "encoding": "UTF-8",
+          "includeOriginalContent": false,
+          "includeSignature": false,
+          "readReceipt": false,
+          "isSendAndArchive": false,
+          "isSchedule": true,
+          "scheduleType": 6,
+          "scheduleTimeLong": "1794495000000",
+          "scheduleTime": "11/12/2026 15:50:00",
+          "timeZone": "Europe/Berlin"
+        }
+      },
+      "sent_at": null,
+      "provider_receipt": {
+        "local_message_id": "msg_texas_t_granite_followup_202611_001",
+        "provider_message_id": "1794303098889001200",
+        "to": "texastgranite@gmail.com",
+        "subject": "Re: Texas T Granite: one number for the Big Country",
+        "status": "scheduled_provider_confirmed",
+        "schedule_time_ms": 1794495000000,
+        "provider_is_schedule": true,
+        "time_zone": "Europe/Berlin"
+      },
+      "verified_in_outbox_at": "2026-11-10T09:34:53.252Z"
+    },
+    {
+      "company": "Brownwood Barndominiums",
+      "local_message_id": "msg_brownwood_barndominiums_followup_20261110_001",
+      "recipient_id": "rec_brownwood_barndominiums",
+      "scheduled_for": "2026-11-12T15:55:00+01:00",
+      "texas_time": "2026-11-12T08:55:00-06:00",
+      "status": "scheduled",
+      "request": {
+        "path_variables": {
+          "accountId": "582393000000002002",
+          "messageId": "1793282403159014500"
+        },
+        "body": {
+          "applicationMessageId": "msg_brownwood_barndominiums_followup_20261110_001",
+          "fromAddress": "hello@northframesites.com",
+          "toAddress": "brownwoodbarndos@gmail.com",
+          "subject": "Re: Brownwood Barndominiums: one tap to call",
+          "content": "Hi Brownwood Barndominiums team,\n\nThe five-step process in the concept gives someone a route from the first consultation to the final walk-through. It sits alongside a clear call button, so the next step is easy to find on a phone. The PDF in my previous email shows the concept.\n\nWould that be useful for the people asking you about a build?\n\nBest,\nNathanael Gutperl\nNorthframe | Website design\nhello@northframesites.com\nAdalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany\nBusiness solicitation. Prefer no further emails? Reply \"no thanks\" and I won't follow up.",
+          "contentType": "plaintext",
+          "encoding": "UTF-8",
+          "includeOriginalContent": false,
+          "includeSignature": false,
+          "readReceipt": false,
+          "isSendAndArchive": false,
+          "isSchedule": true,
+          "scheduleType": 6,
+          "scheduleTimeLong": "1794495300000",
+          "scheduleTime": "11/12/2026 15:55:00",
+          "timeZone": "Europe/Berlin"
+        }
+      },
+      "sent_at": null,
+      "provider_receipt": {
+        "local_message_id": "msg_brownwood_barndominiums_followup_20261110_001",
+        "provider_message_id": "1794303133214002100",
+        "to": "brownwoodbarndos@gmail.com",
+        "subject": "Re: Brownwood Barndominiums: one tap to call",
+        "status": "scheduled_provider_confirmed",
+        "schedule_time_ms": 1794495300000,
+        "provider_is_schedule": true,
+        "time_zone": "Europe/Berlin"
+      },
+      "verified_in_outbox_at": "2026-11-10T09:34:53.252Z"
+    },
+    {
+      "company": "Building as Partners",
+      "local_message_id": "msg_building_as_partners_followup_20261110_001",
+      "recipient_id": "rec_building_as_partners",
+      "scheduled_for": "2026-11-12T16:00:00+01:00",
+      "texas_time": "2026-11-12T09:00:00-06:00",
+      "status": "scheduled",
+      "request": {
+        "path_variables": {
+          "accountId": "582393000000002002",
+          "messageId": "1793278801094011701"
+        },
+        "body": {
+          "applicationMessageId": "msg_building_as_partners_followup_20261110_001",
+          "fromAddress": "hello@northframesites.com",
+          "toAddress": "info@buildingaspartners.com",
+          "subject": "Re: Building as Partners: 47 years, on the homepage",
+          "content": "Hi Building as Partners team,\n\nThe concept places the four ways to build alongside the introduction to your father-daughter team. The idea is to give someone planning a home a clearer starting point for a conversation, rather than leaving them to piece the options together. The PDF in my previous email shows the concept.\n\nWould that fit how you introduce a new client to the process?\n\nBest,\nNathanael Gutperl\nNorthframe | Website design\nhello@northframesites.com\nAdalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany\nBusiness solicitation. Prefer no further emails? Reply \"no thanks\" and I won't follow up.",
+          "contentType": "plaintext",
+          "encoding": "UTF-8",
+          "includeOriginalContent": false,
+          "includeSignature": false,
+          "readReceipt": false,
+          "isSendAndArchive": false,
+          "isSchedule": true,
+          "scheduleType": 6,
+          "scheduleTimeLong": "1794495600000",
+          "scheduleTime": "11/12/2026 16:00:00",
+          "timeZone": "Europe/Berlin"
+        }
+      },
+      "sent_at": null,
+      "provider_receipt": {
+        "local_message_id": "msg_building_as_partners_followup_20261110_001",
+        "provider_message_id": "1794303150615010900",
+        "to": "info@buildingaspartners.com",
+        "subject": "Re: Building as Partners: 47 years, on the homepage",
+        "status": "scheduled_provider_confirmed",
+        "schedule_time_ms": 1794495600000,
+        "provider_is_schedule": true,
+        "time_zone": "Europe/Berlin"
+      },
+      "verified_in_outbox_at": "2026-11-10T09:34:53.252Z"
+    },
+    {
+      "company": "Diamond M. Builders & Construction",
+      "local_message_id": "msg_diamond_m_builders_followup_20261110_001",
+      "recipient_id": "rec_diamond_m_builders",
+      "scheduled_for": "2026-11-12T16:05:00+01:00",
+      "texas_time": "2026-11-12T09:05:00-06:00",
+      "status": "scheduled",
+      "request": {
+        "path_variables": {
+          "accountId": "582393000000002002",
+          "messageId": "1793286001074011700"
+        },
+        "body": {
+          "applicationMessageId": "msg_diamond_m_builders_followup_20261110_001",
+          "fromAddress": "hello@northframesites.com",
+          "toAddress": "diamondmconstruction2019@yahoo.com",
+          "subject": "Re: Diamond M: your farm and ranch work, shown clearly",
+          "content": "Hi Diamond M team,\n\nThe metal buildings and barndos lead the concept, with the towns you serve grouped into a clear list. It is intended to help someone connect the kind of project they have in mind with your service area before getting in touch. The PDF in my previous email shows the concept.\n\nWould that be a useful first step for your customers?\n\nBest,\nNathanael Gutperl\nNorthframe | Website design\nhello@northframesites.com\nAdalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany\nBusiness solicitation. Prefer no further emails? Reply \"no thanks\" and I won't follow up.",
+          "contentType": "plaintext",
+          "encoding": "UTF-8",
+          "includeOriginalContent": false,
+          "includeSignature": false,
+          "readReceipt": false,
+          "isSendAndArchive": false,
+          "isSchedule": true,
+          "scheduleType": 6,
+          "scheduleTimeLong": "1794495900000",
+          "scheduleTime": "11/12/2026 16:05:00",
+          "timeZone": "Europe/Berlin"
+        }
+      },
+      "sent_at": null,
+      "provider_receipt": {
+        "local_message_id": "msg_diamond_m_builders_followup_20261110_001",
+        "provider_message_id": "1794303167768001200",
+        "to": "diamondmconstruction2019@yahoo.com",
+        "subject": "Re: Diamond M: your farm and ranch work, shown clearly",
+        "status": "scheduled_provider_confirmed",
+        "schedule_time_ms": 1794495900000,
+        "provider_is_schedule": true,
+        "time_zone": "Europe/Berlin"
+      },
+      "verified_in_outbox_at": "2026-11-10T09:34:53.252Z"
+    },
+    {
+      "company": "Marble Falls Metal Buildings",
+      "local_message_id": "msg_marble_falls_metal_buildings_followup_20261110_001",
+      "recipient_id": "rec_marble_falls_metal_buildings",
+      "scheduled_for": "2026-11-12T16:10:00+01:00",
+      "texas_time": "2026-11-12T09:10:00-06:00",
+      "status": "scheduled",
+      "request": {
+        "path_variables": {
+          "accountId": "582393000000002002",
+          "messageId": "1793289602552014500"
+        },
+        "body": {
+          "applicationMessageId": "msg_marble_falls_metal_buildings_followup_20261110_001",
+          "fromAddress": "hello@northframesites.com",
+          "toAddress": "mfmetalbuildings@gmail.com",
+          "subject": "Re: Marble Falls Metal Buildings: your own words, not a template",
+          "content": "Hi Marble Falls Metal Buildings team,\n\nThe concept introduces the Hill Country builds alongside the six services, keeping the work examples close to the next inquiry step. It uses your own words as the starting point, so visitors get a clearer introduction to the company. The PDF in my previous email shows the concept.\n\nWould that direction suit Marble Falls Metal Buildings?\n\nBest,\nNathanael Gutperl\nNorthframe | Website design\nhello@northframesites.com\nAdalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany\nBusiness solicitation. Prefer no further emails? Reply \"no thanks\" and I won't follow up.",
+          "contentType": "plaintext",
+          "encoding": "UTF-8",
+          "includeOriginalContent": false,
+          "includeSignature": false,
+          "readReceipt": false,
+          "isSendAndArchive": false,
+          "isSchedule": true,
+          "scheduleType": 6,
+          "scheduleTimeLong": "1794496200000",
+          "scheduleTime": "11/12/2026 16:10:00",
+          "timeZone": "Europe/Berlin"
+        }
+      },
+      "sent_at": null,
+      "provider_receipt": {
+        "local_message_id": "msg_marble_falls_metal_buildings_followup_20261110_001",
+        "provider_message_id": "1794303202469002100",
+        "to": "mfmetalbuildings@gmail.com",
+        "subject": "Re: Marble Falls Metal Buildings: your own words, not a template",
+        "status": "scheduled_provider_confirmed",
+        "schedule_time_ms": 1794496200000,
+        "provider_is_schedule": true,
+        "time_zone": "Europe/Berlin"
+      },
+      "verified_in_outbox_at": "2026-11-10T09:34:53.252Z"
+    },
+    {
+      "company": "Wild Bill’s Fence Company",
+      "local_message_id": "msg_wild_bills_fence_followup_20261110_001",
+      "recipient_id": "rec_wild_bills_fence",
+      "scheduled_for": "2026-11-12T16:15:00+01:00",
+      "texas_time": "2026-11-12T09:15:00-06:00",
+      "status": "scheduled",
+      "request": {
+        "path_variables": {
+          "accountId": "582393000000002002",
+          "messageId": "1793629802316014500"
+        },
+        "body": {
+          "applicationMessageId": "msg_wild_bills_fence_followup_20261110_001",
+          "fromAddress": "hello@northframesites.com",
+          "toAddress": "wildbillsfencecompany@gmail.com",
+          "subject": "Re: Wild Bill’s: fence projects, not shopping carts",
+          "content": "Hi Wild Bill’s team,\n\nIn the concept, each fence type leads to a project inquiry rather than a shopping cart. It is intended to give someone looking at ranch or privacy fencing a way to start discussing the property and the work they need. The PDF in my previous email shows the concept.\n\nWould that fit the way you usually start a fencing project?\n\nBest,\nNathanael Gutperl\nNorthframe | Website design\nhello@northframesites.com\nAdalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany\nBusiness solicitation. Prefer no further emails? Reply \"no thanks\" and I won't follow up.",
+          "contentType": "plaintext",
+          "encoding": "UTF-8",
+          "includeOriginalContent": false,
+          "includeSignature": false,
+          "readReceipt": false,
+          "isSendAndArchive": false,
+          "isSchedule": true,
+          "scheduleType": 6,
+          "scheduleTimeLong": "1794496500000",
+          "scheduleTime": "11/12/2026 16:15:00",
+          "timeZone": "Europe/Berlin"
+        }
+      },
+      "sent_at": null,
+      "provider_receipt": {
+        "local_message_id": "msg_wild_bills_fence_followup_20261110_001",
+        "provider_message_id": "1794303219735001200",
+        "to": "wildbillsfencecompany@gmail.com",
+        "subject": "Re: Wild Bill’s: fence projects, not shopping carts",
+        "status": "scheduled_provider_confirmed",
+        "schedule_time_ms": 1794496500000,
+        "provider_is_schedule": true,
+        "time_zone": "Europe/Berlin"
+      },
+      "verified_in_outbox_at": "2026-11-10T09:34:53.252Z"
+    }
+  ],
+  "status": "all_14_scheduled_and_outbox_verified",
+  "final_verification": {
+    "outbox_count": 20,
+    "verified": [
+      {
+        "id": "1794302728623013400",
+        "to": "gina@precisionwoodworkstx.com",
+        "folder_id": "582393000000002015",
+        "status": "7"
+      },
+      {
+        "id": "1794302943522002100",
+        "to": "info@douglascustomcabinetry.com",
+        "folder_id": "582393000000002015",
+        "status": "7"
+      },
+      {
+        "id": "1794302960934002100",
+        "to": "info@amishoftexas.com",
+        "folder_id": "582393000000002015",
+        "status": "7"
+      },
+      {
+        "id": "1794302995141013400",
+        "to": "info@abilenemillwork.com",
+        "folder_id": "582393000000002015",
+        "status": "7"
+      },
+      {
+        "id": "1794303012498002100",
+        "to": "johnm@armadillocustomcabinets.com",
+        "folder_id": "582393000000002015",
+        "status": "7"
+      },
+      {
+        "id": "1794303029520010900",
+        "to": "sales@hazmakcountertops.com",
+        "folder_id": "582393000000002015",
+        "status": "7"
+      },
+      {
+        "id": "1794303064185002100",
+        "to": "hidalgogranite@gmail.com",
+        "folder_id": "582393000000002015",
+        "status": "7"
+      },
+      {
+        "id": "1794303081641013400",
+        "to": "mttswaco@gmail.com",
+        "folder_id": "582393000000002015",
+        "status": "7"
+      },
+      {
+        "id": "1794303098889001200",
+        "to": "texastgranite@gmail.com",
+        "folder_id": "582393000000002015",
+        "status": "7"
+      },
+      {
+        "id": "1794303133214002100",
+        "to": "brownwoodbarndos@gmail.com",
+        "folder_id": "582393000000002015",
+        "status": "7"
+      },
+      {
+        "id": "1794303150615010900",
+        "to": "info@buildingaspartners.com",
+        "folder_id": "582393000000002015",
+        "status": "7"
+      },
+      {
+        "id": "1794303167768001200",
+        "to": "diamondmconstruction2019@yahoo.com",
+        "folder_id": "582393000000002015",
+        "status": "7"
+      },
+      {
+        "id": "1794303202469002100",
+        "to": "mfmetalbuildings@gmail.com",
+        "folder_id": "582393000000002015",
+        "status": "7"
+      },
+      {
+        "id": "1794303219735001200",
+        "to": "wildbillsfencecompany@gmail.com",
+        "folder_id": "582393000000002015",
+        "status": "7"
+      }
+    ],
+    "new_replies": 0,
+    "threading_samples": "first and last raw headers verified",
+    "verified_at": "2026-11-10T09:34:53.252Z"
+  },
+  "sent_count": 0
+}

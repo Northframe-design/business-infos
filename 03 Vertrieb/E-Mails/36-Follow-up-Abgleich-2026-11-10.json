@@ -1,0 +1,266 @@
+{
+  "checked_date": "2026-11-10",
+  "account": "hello@northframesites.com",
+  "sent_pages": [
+    100,
+    100,
+    22
+  ],
+  "candidates": [
+    {
+      "company": "Wild Bill’s Fence Company",
+      "email": "wildbillsfencecompany@gmail.com",
+      "first_sent": "2026-11-02",
+      "followup_due_7_days": "2026-11-09",
+      "sent_message_id": "1793629802316014500",
+      "draft_message_id": null,
+      "status": "no_followup_found_in_retained_mailbox"
+    },
+    {
+      "company": "Marble Falls Metal Buildings",
+      "email": "mfmetalbuildings@gmail.com",
+      "first_sent": "2026-10-29",
+      "followup_due_7_days": "2026-11-05",
+      "sent_message_id": "1793289602552014500",
+      "draft_message_id": null,
+      "status": "no_followup_found_in_retained_mailbox"
+    },
+    {
+      "company": "Diamond M. Builders & Construction",
+      "email": "diamondmconstruction2019@yahoo.com",
+      "first_sent": "2026-10-29",
+      "followup_due_7_days": "2026-11-05",
+      "sent_message_id": "1793286001074011700",
+      "draft_message_id": null,
+      "status": "no_followup_found_in_retained_mailbox"
+    },
+    {
+      "company": "Brownwood Barndominiums",
+      "email": "brownwoodbarndos@gmail.com",
+      "first_sent": "2026-10-29",
+      "followup_due_7_days": "2026-11-05",
+      "sent_message_id": "1793282403159014500",
+      "draft_message_id": null,
+      "status": "no_followup_found_in_retained_mailbox"
+    },
+    {
+      "company": "Building as Partners",
+      "email": "info@buildingaspartners.com",
+      "first_sent": "2026-10-29",
+      "followup_due_7_days": "2026-11-05",
+      "sent_message_id": "1793278801094011701",
+      "draft_message_id": null,
+      "status": "no_followup_found_in_retained_mailbox"
+    },
+    {
+      "company": "Hazmak",
+      "email": "sales@hazmakcountertops.com",
+      "first_sent": "2026-10-28",
+      "followup_due_7_days": "2026-11-04",
+      "sent_message_id": "1793203202222014500",
+      "draft_message_id": "msg_hazmak_countertops_followup_202611_001",
+      "status": "no_followup_found_in_retained_mailbox"
+    },
+    {
+      "company": "MTTS Granite and Marble",
+      "email": "mttswaco@gmail.com",
+      "first_sent": "2026-10-28",
+      "followup_due_7_days": "2026-11-04",
+      "sent_message_id": "1793203201264014500",
+      "draft_message_id": "msg_mtts_granite_marble_followup_202611_001",
+      "status": "no_followup_found_in_retained_mailbox"
+    },
+    {
+      "company": "Hidalgo Granite",
+      "email": "hidalgogranite@gmail.com",
+      "first_sent": "2026-10-28",
+      "followup_due_7_days": "2026-11-04",
+      "sent_message_id": "1793203200395011700",
+      "draft_message_id": "msg_hidalgo_granite_followup_202611_001",
+      "status": "no_followup_found_in_retained_mailbox"
+    },
+    {
+      "company": "Texas T Granite",
+      "email": "texastgranite@gmail.com",
+      "first_sent": "2026-10-28",
+      "followup_due_7_days": "2026-11-04",
+      "sent_message_id": "1793203200899011700",
+      "draft_message_id": "msg_texas_t_granite_followup_202611_001",
+      "status": "no_followup_found_in_retained_mailbox"
+    },
+    {
+      "company": "Amish Cabinets of Texas",
+      "email": "info@amishoftexas.com",
+      "first_sent": "2026-10-27",
+      "followup_due_7_days": "2026-11-03",
+      "sent_message_id": "1793116802780014500",
+      "draft_message_id": "msg_amish_cabinets_of_texas_followup_202611_001",
+      "status": "no_followup_found_in_retained_mailbox"
+    },
+    {
+      "company": "Abilene Millwork",
+      "email": "info@abilenemillwork.com",
+      "first_sent": "2026-10-27",
+      "followup_due_7_days": "2026-11-03",
+      "sent_message_id": "1793116803117014500",
+      "draft_message_id": "msg_abilene_millwork_followup_202611_001",
+      "status": "no_followup_found_in_retained_mailbox"
+    },
+    {
+      "company": "Douglas Custom Cabinets",
+      "email": "info@douglascustomcabinetry.com",
+      "first_sent": "2026-10-27",
+      "followup_due_7_days": "2026-11-03",
+      "sent_message_id": "1793116802729014500",
+      "draft_message_id": "msg_douglas_custom_cabinets_followup_202611_001",
+      "status": "no_followup_found_in_retained_mailbox"
+    },
+    {
+      "company": "Armadillo Custom Cabinets",
+      "email": "johnm@armadillocustomcabinets.com",
+      "first_sent": "2026-10-27",
+      "followup_due_7_days": "2026-11-03",
+      "sent_message_id": "1793116802885014501",
+      "draft_message_id": "msg_armadillo_custom_cabinets_followup_202611_001",
+      "status": "no_followup_found_in_retained_mailbox"
+    },
+    {
+      "company": "Precision Woodworks",
+      "email": "gina@precisionwoodworkstx.com",
+      "first_sent": "2026-10-27",
+      "followup_due_7_days": "2026-11-03",
+      "sent_message_id": "1793116801600011700",
+      "draft_message_id": "msg_precision_woodworks_followup_202611_001",
+      "status": "no_followup_found_in_retained_mailbox"
+    }
+  ],
+  "upcoming": [
+    {
+      "company": "JP Fencing & More",
+      "email": "jose.jpfencing@gmail.com",
+      "first_sent": "2026-11-06",
+      "followup_due_7_days": "2026-11-13",
+      "sent_message_id": "1793975400536011700",
+      "draft_message_id": null,
+      "status": "no_followup_found_in_retained_mailbox"
+    },
+    {
+      "company": "Westwood Fence Co Inc.",
+      "email": "westwoodfencecoinc@gmail.com",
+      "first_sent": "2026-11-05",
+      "followup_due_7_days": "2026-11-12",
+      "sent_message_id": "1793889000729011700",
+      "draft_message_id": null,
+      "status": "no_followup_found_in_retained_mailbox"
+    }
+  ],
+  "already_sent_metal": [
+    {
+      "company": "Bise Welding & Fabricating, Inc.",
+      "date": "2026-10-29",
+      "sent_message_id": "1793284201979011700",
+      "intended_email": "alexamcgee@bisewelding.com",
+      "actual_email": "alexamcgee@bisewelding.com"
+    },
+    {
+      "company": "Burgess Fabrication",
+      "date": "2026-10-29",
+      "sent_message_id": "1793284202227011700",
+      "intended_email": "sales@burgessfab.com",
+      "actual_email": "ales@burgessfab.com",
+      "initial_sent_message_id": "1792680961083014500"
+    },
+    {
+      "company": "Fine Line Production",
+      "date": "2026-10-29",
+      "sent_message_id": "1793284202057011700",
+      "intended_email": "sales@finelineproduction.com",
+      "actual_email": "sales@finelineproduction.com"
+    },
+    {
+      "company": "San Miguel Ironworks",
+      "date": "2026-10-29",
+      "sent_message_id": "1793284201611011700",
+      "intended_email": "rosa@sanmiguelironworks.com",
+      "actual_email": "rosa@sanmiguelironworks.com"
+    },
+    {
+      "company": "Twisted Metals Welding & Fabrication, LLC",
+      "date": "2026-10-29",
+      "sent_message_id": "1793284200464014501",
+      "intended_email": "troy@twistedmetalswelding.com",
+      "actual_email": "troy@twistedmetalswelding.com"
+    },
+    {
+      "company": "Castle Ironwork",
+      "date": "2026-10-29",
+      "sent_message_id": "1793284202305011700",
+      "intended_email": "sales@castleironwork.com",
+      "actual_email": "sales@castleironwork.com"
+    },
+    {
+      "company": "Lone Star Ironworks",
+      "date": "2026-10-29",
+      "sent_message_id": "1793284202978014500",
+      "intended_email": "noahsmith22@gmail.com",
+      "actual_email": "noahsmith22@gmail.com"
+    },
+    {
+      "company": "Quality Ornamental Iron",
+      "date": "2026-10-29",
+      "sent_message_id": "1793284202794014500",
+      "intended_email": "qualityirontx@yahoo.com",
+      "actual_email": "qualityirontx@yahoo.com"
+    },
+    {
+      "company": "2911 Fabrication LLC",
+      "date": "2026-10-29",
+      "sent_message_id": "1793284202957014500",
+      "intended_email": "info@2911fabrication.com",
+      "actual_email": "info@2911fabrication.com"
+    },
+    {
+      "company": "Texas Metal Design",
+      "date": "2026-10-29",
+      "sent_message_id": "1793284203007014500",
+      "intended_email": "texasmetaldesign@gmail.com",
+      "actual_email": "texasmetaldesign@gmail.com"
+    },
+    {
+      "company": "Neill Mechanical Technology",
+      "date": "2026-10-29",
+      "sent_message_id": "1793284203013014500",
+      "intended_email": "nmti@sbcglobal.net",
+      "actual_email": "nmti@sbcglobal.net"
+    },
+    {
+      "company": "Studio Ironworks LLC",
+      "date": "2026-10-29",
+      "sent_message_id": "1793284203077014500",
+      "intended_email": "studioironworks.tx@gmail.com",
+      "actual_email": "studioironworks.tx@gmail.com"
+    },
+    {
+      "company": "Wild West Welding",
+      "date": "2026-10-29",
+      "sent_message_id": "1793284202236011700",
+      "intended_email": "wildwestweldingtx@gmail.com",
+      "actual_email": "wildwestweldingtx@gmail.com"
+    }
+  ],
+  "address_mismatches": [
+    {
+      "company": "Burgess Fabrication",
+      "date": "2026-10-29",
+      "sent_message_id": "1793284202227011700",
+      "intended_email": "sales@burgessfab.com",
+      "actual_email": "ales@burgessfab.com",
+      "initial_sent_message_id": "1792680961083014500"
+    }
+  ],
+  "limits": [
+    "retained mailbox only",
+    "not proof of delivery",
+    "no mailbox writes or sends"
+  ]
+}
