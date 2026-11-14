@@ -1,0 +1,24 @@
+{
+  "version": "site-v2, mobile corrections 2026-11-12",
+  "source": "leads/Construction & Repair/amish-cabinets-of-texas/site-v2",
+  "pdf_pages": 6,
+  "video_duration_seconds": 28,
+  "video_audio": false,
+  "assets": [
+    {
+      "filename": "amish-cabinets-of-texas-v2-website-concept.pdf",
+      "path": "C:\\Users\\natgu\\Documents\\business-infos\\03 Vertrieb\\Versandpakete\\2026-11-12-Amish-v2\\amish-cabinets-of-texas-v2-website-concept.pdf",
+      "bytes": 983467,
+      "sha256": "3d4d839afcd26a9f5ea6ef2d435aa451967f3eba0ba7bcc57fcd7ef2e3e76ac7"
+    },
+    {
+      "filename": "amish-cabinets-of-texas-v2-scroll.mp4",
+      "path": "C:\\Users\\natgu\\Documents\\business-infos\\03 Vertrieb\\Versandpakete\\2026-11-12-Amish-v2\\amish-cabinets-of-texas-v2-scroll.mp4",
+      "bytes": 5478821,
+      "sha256": "880f5ca2b473321b475c08d27fb3c0f008840f27c985d04302d107e950fb7a7f"
+    }
+  ],
+  "status": "sent",
+  "provider_message_id": "1794510153898013700",
+  "sent_at": "2026-11-12T19:02:33.898000+00:00"
+}

@@ -1,0 +1,88 @@
+{
+  "verified_at": "2026-11-12T19:04:10.895610+00:00",
+  "proof": [
+    {
+      "data": {
+        "requestId": "26cecbd7-7227-411f-b18b-1474ee0b8c29",
+        "status": {
+          "code": 200,
+          "description": "OK"
+        },
+        "data": {
+          "htmlContent": "<meta/><body><div style=\"font-family:Verdana, Arial, Helvetica, sans-serif; font-size:10pt\"><div>Hi Daniel, <br/></div><div><br/></div><div>Sorry — I accidentally sent the wrong version of the website concept in my previous email. Please disregard those attachments.<br/></div><div><br/></div><div>The correct PDF and short scroll video are attached here. This version puts your custom cabinetry and hardwood options up front, with a clear path to requesting an estimate.<br/></div><div><br/></div><div>Does this direction feel right for your showroom?<br/></div><div><br/></div><div>Best,<br/></div><div>Nathanael Gutperl<br/></div><div>Northframe | Website design<br/></div><div><a target=\"_blank\" href=\"mailto:hello@northframesites.com\">hello@northframesites.com</a><br/></div><div>Adalbert-Stifter-Straße 31b, 65232 Taunusstein, Germany<br/></div><div>Business solicitation. Prefer no further emails? Reply &quot;no thanks&quot; and I won’t follow up.<br/></div></div><br/></body>"
+        }
+      },
+      "headers": {
+        "content-length": "1114",
+        "content-type": "application/json;charset=UTF-8"
+      },
+      "status": "success"
+    },
+    {
+      "data": {
+        "requestId": "17fcb9d8-a711-434b-8e6f-2daafe242d6d",
+        "status": {
+          "code": 200,
+          "description": "OK"
+        },
+        "data": {
+          "message": {
+            "attachments": [
+              {
+                "attachmentSize": 983467,
+                "attachmentName": "amish-cabinets-of-texas-v2-website-concept.pdf",
+                "attachmentId": "140138029539060220"
+              },
+              {
+                "attachmentSize": 5478821,
+                "attachmentName": "amish-cabinets-of-texas-v2-scroll.mp4",
+                "attachmentId": "140138029539060240"
+              }
+            ],
+            "messageId": "1794510153898013700"
+          }
+        }
+      },
+      "headers": {
+        "content-length": "412",
+        "content-type": "application/json;charset=UTF-8"
+      },
+      "status": "success"
+    },
+    {
+      "data": {
+        "requestId": "b7a7e0f5-c766-45a7-9600-9f1fc6f5c3ac",
+        "status": {
+          "code": 200,
+          "description": "OK"
+        },
+        "data": {
+          "summary": "",
+          "toAddr": "&quot;Daniel Kelly&quot; &lt;daniel@amishoftexas.com&gt;",
+          "sentDateInGMT": "0",
+          "calendarType": "0",
+          "subject": "Re: Amish Cabinets of Texas: let the hardwood lead",
+          "messageId": "1794510153898013700",
+          "flagId": "0",
+          "status2": "0",
+          "priority": "0",
+          "hasInline": "false",
+          "toAddress": "&quot;Daniel Kelly&quot; &lt;daniel@amishoftexas.com&gt;",
+          "folderId": "582393000000002012",
+          "ccAddress": "Not Provided",
+          "hasAttachment": "1",
+          "size": "-1",
+          "sender": "",
+          "receivedTime": "1794510153898",
+          "fromAddress": "&quot;Nathanael Gutperl&quot; &lt;hello@northframesites.com&gt;",
+          "status": "1"
+        }
+      },
+      "headers": {
+        "content-length": "679",
+        "content-type": "application/json;charset=UTF-8"
+      },
+      "status": "success"
+    }
+  ]
+}
