@@ -31,6 +31,9 @@ Bereits geschriebene Entwürfe bleiben unverändert (21-Versandfertig-Metallbau 
 - **Zustellung prüfen:** Anhänge erhöhen das Spam-Risiko. Vor der Runde eine Testmail mit beiden Anhängen an eigene Gmail- und Outlook-Postfächer schicken; Bounces und Spam-Rückmeldungen dieser Kohorte getrennt beobachten.
 - Follow-up wie bisher, mit "The attached PDF shows it." statt Link.
 
+### Änderung 16.11.2026 (Entscheidung Nathanael) — gilt für alle künftigen Mails
+- **Keine Striche im Mailtext** (Betreff, Text, Follow-ups): keine Gedankenstriche, kein " - " als Trenner, und Bindestrich-Wörter umformulieren. Statt "15-second scroll video" also z. B. "a short scroll video of 15 seconds", statt "toll-free number" "free number". Ausnahme nur Eigennamen und Adressen, wie die Firma sie selbst schreibt (z. B. "Bar-B-Q", Straßenname in der Signatur). Der Mustersatz oben gilt entsprechend ohne Bindestrich. Bereits terminierte Mails bleiben unverändert.
+
 ## A — JCI Roofing / Direkt und konkret
 
 **Subject:** A website concept for JCI
